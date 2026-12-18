@@ -1,0 +1,11 @@
+{% extends '_base.html' %}
+
+{% block headlinks %}
+<link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}" />
+<meta http-equiv="refresh" content="0.1; url=/puzzle/">
+{% endblock %}
+
+
+{% block content %}
+<p>New puzzles are loading...</p>
+{% endblock %}

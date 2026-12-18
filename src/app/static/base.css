@@ -1,0 +1,44 @@
+html {
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+body {
+    font-size: 1.2rem;
+    color: black;
+    margin: 0.8rem;
+    background-color: #eefdff;
+}
+
+nav {
+    font-size: 0.75rem;
+    padding: 0.75rem 1rem;
+    background-color: #00007F;
+    color: #FFFF50;
+    border-radius: 0.5rem;
+}
+
+nav a,
+nav a:visited {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: #FFFF50;
+}
+
+nav a:last-child {
+    margin-right: 0;
+}
+
+nav a:hover {
+    color: #FFFFE0;
+}
+
+h2 {
+    text-align: center;
+    font-variant: small-caps;
+}
+
+p {
+    margin: 0 2rem;
+    padding: 0.5rem;
+}

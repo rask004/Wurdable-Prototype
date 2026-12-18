@@ -1,0 +1,27 @@
+{% extends '_base.html' %}
+
+{% block title %}
+Main Page
+{% endblock %}
+
+{% block headlinks %}
+<link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}" />
+{% endblock %}
+
+{% block nav %}
+{% if puzzle_exists %}
+<a href="/puzzle/">Return to Current Puzzle</a>
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<h2>Available Puzzles</h2>
+<br />
+<section class="puzzle-grid">
+    {% for name in wordlists %}
+    <div>
+        <a href="/{{ name }}/">{{ name|upper }}</a>
+    </div>
+    {% endfor %}
+    </div>
+    {% endblock %}

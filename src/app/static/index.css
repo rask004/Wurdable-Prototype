@@ -1,0 +1,29 @@
+.puzzle-grid a {
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+}
+
+.puzzle-grid a:hover {
+    background-color: #DADAFF;
+}
+
+.puzzle-grid a:active {
+    color: black;
+}
+
+.puzzle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    place-items: center baseline;
+    place-content: stretch stretch;
+    padding: 2rem 1rem 1rem;
+    border-top: 1px solid lightgrey;
+}
+
+.puzzle-grid>div {
+    padding: 1rem;
+    place-self: stretch stretch;
+    text-align: center;
+}

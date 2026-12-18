@@ -1,0 +1,16 @@
+{% extends '_base.html' %}
+
+{% block title %}
+Error, Puzzles
+{% endblock %}
+
+{% block headlinks %}
+<link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}" />
+<meta http-equiv="refresh" content="30; url=/">
+{% endblock %}
+
+{% block content %}
+<p>There was an Error while loading puzzles.</p>
+<p>It could be that a puzzle file is missing, the wrong information was loaded, or another error.</p>
+<p>Please use the links above to return to the Main Page.</p>
+{% endblock %}

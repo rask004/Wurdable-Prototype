@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Wurdable - {% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {% block headlinks %}{% endblock %}
+</head>
+
+<body>
+    <nav>
+        <a href="/">Main Page</a>
+        {% block nav %}{% endblock %}
+    </nav>
+    {% block content %}{% endblock %}
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+{% extends '_base.html' %}
+
+{% block title %}
+Puzzles
+{% endblock %}
+
+{% block headlinks %}
+<link rel="stylesheet" href="{{ url_for('static', filename='puzzle.css') }}" />
+<script defer src="{{ url_for('static', filename='puzzle.js') }}"></script>
+{% endblock %}
+
+{% block content %}
+<h2>{% if context['primary'] %}Primary
+    {% endif %}
+    {{ context['form'] }}</h2>
+<section class="puzzle-container">
+    <div>
+        {% set wordcount = context['word'].split(" ") | length %}
+        <p class="description">
+            {{ context['description'] }}
+            {% if wordcount > 1 %}
+            , {{ wordcount }} words
+            {% endif %}
+        </p>
+    </div>
+    <div id="puzzle" data-word="{{ context['word'] }}">
+        {% for x in range(context['guesses']) %}
+        <div class=" puzzle-row">
+            {% for letter in context['word'] %}
+            {% if letter == " " %}
+            <span class="puzzle-space"></span>
+            {% else %}
+            <span class="puzzle-letter"></span>
+            {% endif %}
+            {% endfor %}
+        </div>
+        {% endfor %}
+
+    </div>
+    <div>
+        <p id="status">Ready.</p>
+    </div>
+    <div class="keyboard">
+        {% if context['keyboard_lang'] == 'es' %}
+        {% include "kboard_es.html" %}
+        {% endif %}
+    </div>
+</section>
+{% endblock %}
